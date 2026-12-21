@@ -1,0 +1,698 @@
+<html>
+<head>
+<style>
+body{
+display:flex;
+margin:0;
+font-family:Arial;
+font-size:17px;
+background:#f6f3f3}
+.menu{
+width:220px;
+background:#fdf0f0;
+padding:20px;
+display:flex;
+flex-direction:column;
+border:2px solid #333;
+border-radius:12px;
+margin:10px;
+height:fit-content;
+}
+.menu h2{
+font-size:28px;
+}
+.menu a{
+display:block;
+background:transparent;
+border:1px solid #ccc;
+border-radius:8px;
+padding:12px;
+text-align:left;
+font-size:18px;
+cursor:pointer;
+color:black;
+text-decoration:none;
+margin-bottom:8px;
+}
+.menu a:hover{
+background:#d3d3ff}
+.content{
+width:950px;
+background:#fdf0f0;
+padding:25px;
+overflow-y:auto;
+height:800px;
+border:2px solid #333;
+border-radius:12px;
+margin:10px;
+}
+.section{
+border: 2px solid #333;
+border-radius: 12px;
+padding: 20px;
+margin-bottom: 25px;
+background: #fff;
+display:block;
+}
+pre{
+background:#f2f2f2;
+padding:10px;
+border-left:4px solid rgb(21, 21, 23);
+border-radius:5px;
+border:2px solid #999;
+}
+.box{
+background:#eee;
+padding:12px;
+}
+.output{
+border-left:3px solid #333;
+padding-left:15px;
+margin:15px 0;
+border: 2px dashed #4a90e2;
+border-radius: 8px;
+padding: 12px;
+background: #f8fbff;
+}
+h1{
+border-bottom:3px solid #0f1114;
+padding-bottom:6px;
+}
+h2{
+border-left:5px solid #050607;
+padding-left:10px;
+}
+</style>
+</head>
+<body>
+<div class="menu">
+<h2>HTML Tags</h2>
+<a href="#heading">• Heading Tags</a>
+<a href="#para">• Paragraph Tags</a>
+<a href="#anchor">• Anchor Tags</a>
+<a href="#image">• Image Tags</a>
+<a href="#list">• List Tags</a>
+<a href="#form">• Form Tags</a>
+<a href="#table">• Table Tags</a>
+<a href="#format">• Text formatting Tags</a>
+<a href="#semantic">• Semantic Tags</a>
+<a href="#multi">• Multimedia Tags</a>
+<h2>Other Important Tags</h2>
+<a href="#div">• Div Tags</a>
+<a href="#span">• Span Tags</a>
+<a href="#text">• Text Tags</a>
+<a href="#audio">• Audio Tags</a>
+<a href="#frame">• iframe Tags</a>
+</div>
+
+<div class="content">
+
+<div id="heading" class="section">
+<h1>1. Heading Tags</h1>
+<p><b>Definition:</b> Defines titles and subtitles from h1 to h6.</p>
+<p><b>Tags used:</b> h1, h2, h3, h4, h5, h6</p>
+<h2>h1 - Main Heading</h2>
+<p><b>Definition:</b> Main title of page.Use only once.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;h1&gt;Main Heading&lt;/h1&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><h1>Main Heading</h1>
+</div>
+<h2>h2 - Sub Heading</h2>
+<p><b>Definition:</b> Sub title under h1.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;h2&gt;Sub Heading&lt;/h2&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><h2>Sub Heading</h2>
+</div>
+<h2>h3 - Section Heading</h2>
+<p><b>Definition:</b> Section title.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;h3&gt;Section Heading&lt;/h3&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><h3>Section Heading</h3>
+</div>
+<h2>h4 - Small Heading</h2>
+<p><b>Definition:</b> Smaller sub-topic inside h3.</p>
+<p><b>Syntax:</b></p><pre>&lt;h4&gt;Small Heading&lt;/h4&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><h4>Small Heading</h4>
+</div>
+<h2>h5 - Smaller Heading</h2>
+<p><b>Definition:</b> Minor heading under h4.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;h5&gt;Smaller Heading&lt;/h5&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><h5>Smaller Heading</h5>
+</div>
+<h2>h6 - Smallest Heading</h2>
+<p><b>Definition:</b> Least important, smallest heading.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;h6&gt;Smallest Heading&lt;/h6&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><h6>Smallest Heading</h6>
+</div>
+</div>
+
+<div id="para" class="section">
+<h1>2. Paragraph Tags</h1>
+<p><b>Definition:</b> Defines text blocks and line controls.</p>
+<p><b>Tags used:</b> p, br, hr, pre</p>
+<h2>p - Paragraph</h2>
+<p><b>Definition:</b> Block of text.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;p&gt;This is a paragraph.&lt;/p&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><p>This is a paragraph.</p>
+</div>
+<h2>br - Line Break</h2>
+<p><b>Definition:</b> Breaks line,no closing tag.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;p&gt;Line one.&lt;br&gt;Line two.&lt;/p&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><p>Line one.<br>Line two.</p>
+</div>
+<h2>hr - Horizontal Line</h2>
+<p><b>Definition:</b> Draws a horizontal line.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;hr&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><hr>
+</div>
+<h2>pre - Preformatted Text</h2>
+<p><b>Definition:</b> Keeps spaces and line breaks as written.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;pre&gt;Line 1
+  Line 2&lt;/pre&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><pre>Line 1
+  Line 2</pre></div>
+</div>
+
+<div id="anchor" class="section">
+<h1>3. Anchor Tags</h1>
+<p><b>Definition:</b> Creates hyperlinks.</p>
+<p><b>Tags used:</b> a</p>
+<h2>a - Link</h2>
+<p><b>Definition:</b> Links to page, file or section.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;a href="https://example.com"&gt;Example&lt;/a&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><a href="https://example.com">Example</a>
+</div>
+<h2>a - Same Page Link</h2>
+<p><b>Definition:</b> Jumps to id inside same page.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;a href="#heading"&gt;Go to Top&lt;/a&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><a href="#heading">Go to Top</a>
+</div>
+<h2>a - Email Link</h2>
+<p><b>Definition:</b> Opens mail app.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;a href="mailto:abc@gmail.com"&gt;Mail Me&lt;/a&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><a href="mailto:abc@gmail.com">Mail Me</a>
+</div>
+</div>
+
+<div id="image" class="section">
+<h1>4. Image Tags</h1>
+<p><b>Definition:</b> Shows image on page.</p>
+<p><b>Tags used:</b> img, figure, figcaption</p>
+<h2>img - Image</h2>
+<p><b>Definition:</b> Embeds image.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;img src="pic.jpg" alt="My Pic" width="200"&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><img src="https://via.placeholder.com/200" alt="My Pic" width="200">
+</div>
+<h2>figure - Figure</h2>
+<p><b>Definition:</b> Groups image with caption.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;figure&gt;&lt;img src="pic.jpg"&gt;&lt;figcaption&gt;My Pic&lt;/figcaption&gt;&lt;/figure&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><figure><img src="https://via.placeholder.com/150" alt="pic"><figcaption>My Pic</figcaption></figure>
+</div>
+<h2>figcaption - Caption</h2>
+<p><b>Definition:</b> Caption for figure image.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;figcaption&gt;This is caption&lt;/figcaption&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><figcaption>This is caption</figcaption>
+</div>
+</div>
+
+<div id="list" class="section">
+<h1>5. List Tags</h1>
+<p><b>Definition:</b> Creates lists.</p>
+<p><b>Tags used:</b> ul, ol, li, dl, dt, dd</p>
+<h2>ul - Unordered List</h2>
+<p><b>Definition:</b> Bullet list.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;ul&gt;&lt;li&gt;Apple&lt;/li&gt;&lt;li&gt;Mango&lt;/li&gt;&lt;/ul&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output">
+  <ul>
+    <li>Apple</li>
+    <li>Mango</li>
+  </ul>
+</div>
+<h2>ol - Ordered List</h2>
+<p><b>Definition:</b> Numbered list.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;ol&gt;&lt;li&gt;One&lt;/li&gt;&lt;li&gt;Two&lt;/li&gt;&lt;/ol&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output">
+  <ol>
+    <li>One</li>
+    <li>Two</li>
+  </ol>
+</div>
+<h2>li - List Item</h2>
+<p><b>Definition:</b> Single item inside ul or ol.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;li&gt;Item&lt;/li&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output">
+  <ul>
+    <li>Item</li>
+  </ul>
+</div>
+<h2>dl - Description List</h2>
+<p><b>Definition:</b> List of terms and descriptions.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;dl&gt;&lt;dt&gt;HTML&lt;/dt&gt;&lt;dd&gt;Markup Language&lt;/dd&gt;&lt;/dl&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output">
+  <dl>
+    <dt>HTML</dt>
+    <dd>Markup Language</dd>
+  </dl>
+</div>
+<h2>dt / dd - Term / Description</h2>
+<p><b>Definition:</b> dt is term, dd is its description.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;dt&gt;HTML&lt;/dt&gt;&lt;dd&gt;Language&lt;/dd&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output">
+  <dl>
+    <dt>HTML</dt>
+    <dd>Language</dd>
+  </dl>
+</div>
+</div>
+
+<div id="form" class="section">
+<h1>6. Form Tags</h1>
+<p><b>Definition:</b> Takes input from user.</p>
+<p><b>Tags used:</b> form, input, label, textarea, select, option, button</p>
+<h2>form - Form</h2>
+<p><b>Definition:</b> Container for inputs.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;form&gt;&lt;input&gt;&lt;/form&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output">
+  <form><input placeholder="Name"></form>
+</div>
+<h2>input - Input</h2>
+<p><b>Definition:</b> Takes text, password, email etc.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;input type="text" placeholder="Name"&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output">
+  <input type="text" placeholder="Name">
+</div>
+<h2>label - Label</h2>
+<p><b>Definition:</b> Label for input.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;label&gt;Name:&lt;/label&gt;&lt;input&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><label>Name:</label> <input>
+</div>
+<h2>textarea - Text Area</h2>
+<p><b>Definition:</b> Multi-line text box.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;textarea&gt;Write here&lt;/textarea&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><textarea>Write here</textarea>
+</div>
+<h2>select / option - Dropdown</h2>
+<p><b>Definition:</b> Dropdown list.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;select&gt;&lt;option&gt;Apple&lt;/option&gt;&lt;option&gt;Mango&lt;/option&gt;&lt;/select&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><select><option>Apple</option><option>Mango</option></select>
+</div>
+<h2>button - Button</h2>
+<p><b>Definition:</b> Clickable button.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;button&gt;Submit&lt;/button&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><button>Submit</button></div>
+</div>
+
+<div id="table" class="section">
+<h1>7. Table Tags</h1>
+<p><b>Definition:</b> Shows data in rows and columns.</p>
+<p><b>Tags used:</b> table, tr, td, th, caption, thead, tbody</p>
+<h2>table - Table</h2>
+<p><b>Definition:</b> Container for table.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Data&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><table border="1">
+  <tr>
+    <td>Data</td>
+  </tr>
+</table>
+</div>
+<h2>tr - Table Row</h2>
+<p><b>Definition:</b> One row in table.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;tr&gt;&lt;td&gt;Nikki&lt;/td&gt;&lt;/tr&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><table border="1">
+  <tr>
+    <td>Nikki</td>
+  </tr>
+</table>
+</div>
+<h2>td - Table Data</h2>
+<p><b>Definition:</b> One cell data.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;td&gt;Nikki&lt;/td&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><table border="1">
+  <tr>
+    <td>Nikki</td>
+  </tr>
+</table>
+</div>
+<h2>th - Table Heading</h2>
+<p><b>Definition:</b> Bold heading cell.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;th&gt;Name&lt;/th&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><table border="1">
+  <tr>
+    <th>Name</th>
+  </tr>
+</table>
+</div>
+<h2>caption - Caption</h2>
+<p><b>Definition:</b> Title of table.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;caption&gt;Student Table&lt;/caption&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><table border="1"><caption>Student Table</caption>
+  <tr>
+    <td>Nikki</td>
+  </tr>
+</table>
+</div>
+<h2>thead / tbody - Head / Body</h2>
+<p><b>Definition:</b> Groups header rows and body rows.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><table border="1">
+  <thead>
+    <tr>
+      <th>Name</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Nikki</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<div id="format" class="section">
+<h1>8. Text Formatting Tags</h1>
+<p><b>Definition:</b> Styles text.</p>
+<p><b>Tags used:</b> b, strong, i, em, u, mark, small, del, ins, sub, sup</p>
+<h2>b - Bold</h2>
+<p><b>Definition:</b> Makes text bold.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;b&gt;Bold&lt;/b&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><b>Bold</b>
+</div>
+<h2>strong - Important</h2>
+<p><b>Definition:</b> Bold with importance.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;strong&gt;Important&lt;/strong&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><strong>Important</strong>
+</div>
+<h2>i - Italic</h2>
+<p><b>Definition:</b> Makes text italic.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;i&gt;Italic&lt;/i&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><i>Italic</i>
+</div>
+<h2>em - Emphasis</h2>
+<p><b>Definition:</b> Italic with emphasis.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;em&gt;Emphasis&lt;/em&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><em>Emphasis</em>
+</div>
+<h2>u - Underline</h2>
+<p><b>Definition:</b> Underlines text.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;u&gt;Underline&lt;/u&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><u>Underline</u>
+</div>
+<h2>mark - Highlight</h2>
+<p><b>Definition:</b> Highlights text.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;mark&gt;Highlight&lt;/mark&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><mark>Highlight</mark>
+</div>
+<h2>small - Small</h2>
+<p><b>Definition:</b> Makes text small.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;small&gt;Small&lt;/small&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><small>Small</small>
+</div>
+<h2>del / ins - Deleted / Inserted</h2>
+<p><b>Definition:</b> del shows cut text, ins shows added text.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;del&gt;Old&lt;/del&gt; &lt;ins&gt;New&lt;/ins&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output">
+  <del>Old</del> 
+  <ins>New</ins>
+</div>
+<h2>sub / sup - Subscript / Superscript</h2>
+<p><b>Definition:</b> Small text below / above.</p>
+<p><b>Syntax:</b></p>
+<pre>H&lt;sub&gt;2&lt;/sub&gt;O , X&lt;sup&gt;2&lt;/sup&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output">H<sub>2</sub>O , X<sup>2</sup></div>
+</div>
+
+<div id="semantic" class="section">
+<h1>9. Semantic Tags</h1>
+<p><b>Definition:</b> Gives meaning to page structure.</p>
+<p><b>Tags used:</b> header, nav, main, section, article, aside, footer</p>
+<h2>header - Header</h2>
+<p><b>Definition:</b> Top part of page.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;header&gt;My Website&lt;/header&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><header>My Website</header>
+</div>
+<h2>nav - Navigation</h2>
+<p><b>Definition:</b> Menu links.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;nav&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/nav&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output">
+  <nav><a href="#">Home</a></nav>
+</div>
+<h2>main - Main</h2>
+<p><b>Definition:</b> Main content of page.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;main&gt;Main Content&lt;/main&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><main>Main Content</main>
+</div>
+<h2>section - Section</h2>
+<p><b>Definition:</b> One section of page.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;section&gt;Section Content&lt;/section&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><section>Section Content</section>
+</div>
+<h2>article - Article</h2>
+<p><b>Definition:</b> Independent article / blog.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;article&gt;Blog Post&lt;/article&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><article>Blog Post</article>
+</div>
+<h2>aside - Aside</h2>
+<p><b>Definition:</b> Side content like ads.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;aside&gt;Side Info&lt;/aside&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><aside>Side Info</aside>
+</div>
+<h2>footer - Footer</h2>
+<p><b>Definition:</b> Bottom part of page.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;footer&gt;Copyright 2026&lt;/footer&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><footer>Copyright 2026</footer></div>
+</div>
+
+<div id="multi" class="section">
+<h1>14. Multimedia Tags</h1>
+<p><b>Definition:</b> Used to add video, audio and subtitles.</p>
+<p><b>Tags used:</b> video, audio, source, track</p>
+<h2>video - Video</h2>
+<p><b>Definition:</b> Plays video.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;video src="https://www.w3schools.com/html/mov_bbb.mp4" controls width="300"&gt;&lt;/video&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><video src="https://www.w3schools.com/html/mov_bbb.mp4" controls width="300"></video></div>
+<h2>audio - Audio</h2>
+<p><b>Definition:</b> Plays audio.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;audio src="https://www.w3schools.com/html/horse.mp3" controls&gt;&lt;/audio&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><audio src="https://www.w3schools.com/html/horse.mp3" controls></audio></div>
+<h2>source - Source</h2>
+<p><b>Definition:</b> Gives different file formats for video/audio.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;video controls width="300"&gt;
+  &lt;source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"&gt;
+  &lt;source src="https://www.w3schools.com/html/mov_bbb.ogg" type="video/ogg"&gt;
+&lt;/video&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><video controls width="300"><source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"><source src="https://www.w3schools.com/html/mov_bbb.ogg" type="video/ogg"></video></div>
+<h2>track - Track</h2>
+<p><b>Definition:</b> Adds subtitles to video.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;video controls width="300"&gt;
+  &lt;source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"&gt;
+  &lt;track src="https://raw.githubusercontent.com/ctavan/express-validator/master/test/fixtures/subtitles.vtt" kind="subtitles" srclang="en" label="English" default&gt;
+&lt;/video&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><video controls width="300"><source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"><track src="https://raw.githubusercontent.com/ctavan/express-validator/master/test/fixtures/subtitles.vtt" kind="subtitles" srclang="en" label="English" default></video><br>Subtitles track added - click CC button</div>
+</div>
+
+<div id="div" class="section">
+<h1>11. Div Tags</h1>
+<p><b>Definition:</b> Block container to group elements.</p>
+<p><b>Tags used:</b> div</p>
+<h2>div - Division</h2>
+<p><b>Definition:</b> Groups block elements.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;div&gt;This is a box&lt;/div&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output">
+  <div>This is a box</div>
+</div>
+<h2>div - Nested Div</h2>
+<p><b>Definition:</b> Div inside div.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;div&gt;Outer&lt;div&gt;Inner&lt;/div&gt;&lt;/div&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><div>Outer<div>Inner</div></div></div>
+</div>
+
+<div id="span" class="section">
+<h1>12. Span Tags</h1>
+<p><b>Definition:</b> Inline container.</p>
+<p><b>Tags used:</b> span</p>
+<h2>span - Span</h2>
+<p><b>Definition:</b> Styles part of text without new line.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;p&gt;Hello &lt;span&gt;World&lt;/span&gt;&lt;/p&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><p>Hello <span style="color:red">World</span></p></div>
+</div>
+
+<div id="text" class="section">
+<h1>13. Text Tags</h1>
+<p><b>Definition:</b> Tags for normal text and formatting.</p>
+<p><b>Tags used:</b> p, b, i, u, strong, em, mark, small, code, abbr</p>
+<h2>code - Code</h2>
+<p><b>Definition:</b> Shows computer code.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;code&gt;print("Hi")&lt;/code&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><code>print("Hi")</code>
+</div>
+<h2>abbr - Abbreviation</h2>
+<p><b>Definition:</b> Shows full form on hover.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;abbr title="Hyper Text Markup Language"&gt;HTML&lt;/abbr&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><abbr title="Hyper Text Markup Language">HTML</abbr>
+</div>
+<h2>q / blockquote - Quote</h2>
+<p><b>Definition:</b> Short quote and long quote.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;q&gt;Hello&lt;/q&gt; &lt;blockquote&gt;Long quote&lt;/blockquote&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><q>Hello</q><blockquote>Long quote</blockquote></div>
+</div>
+
+<div id="audio" class="section">
+<h1>14. Audio Tags</h1>
+<p><b>Definition:</b> Adds audio.</p>
+<p><b>Tags used:</b> audio, source</p>
+<h2>audio - Audio Player</h2>
+<p><b>Definition:</b> Audio player with controls.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;audio src="https://www.w3schools.com/html/horse.mp3" controls&gt;&lt;/audio&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><audio src="https://www.w3schools.com/html/horse.mp3" controls></audio>
+</div>
+<h2>audio + source</h2>
+<p><b>Definition:</b> Multiple audio formats.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;audio controls&gt;&lt;source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg"&gt;&lt;/audio&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><audio controls><source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg"></audio></div>
+</div>
+
+<div id="frame" class="section">
+<h1>15. iframe Tags</h1>
+<p><b>Definition:</b> Shows another webpage inside page.</p>
+<p><b>Tags used:</b> iframe</p>
+<h2>iframe - Inline Frame</h2>
+<p><b>Definition:</b> Embeds other site / video.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;iframe src="https://example.com" width="300" height="200"&gt;&lt;/iframe&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><iframe src="https://example.com" width="300" height="200"></iframe></div>
+<h2>iframe - YouTube Video</h2>
+<p><b>Definition:</b> Embeds YouTube video.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;iframe width="300" height="200" src="https://www.youtube.com/embed/tgbNymZ7vqY"&gt;&lt;/iframe&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><iframe width="300" height="200" src="https://www.youtube.com/embed/tgbNymZ7vqY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<h2>iframe - Google Map</h2>
+<p><b>Definition:</b> Embeds live map.</p>
+<p><b>Syntax:</b></p>
+<pre>&lt;iframe src="https://www.google.com/maps?q=Vijayawada&output=embed" width="300" height="200"&gt;&lt;/iframe&gt;</pre>
+<p><b>Output:</b></p>
+<div class="output"><iframe src="https://www.google.com/maps?q=Vijayawada&output=embed" width="300" height="200"></iframe></div>
+</div>
+
+</div>
+</body>
+</html>
